@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APP TITLE | Nebraska Journalism AI Workshop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the data</a>
+  <header class="site">
+    <div class="wrap"><a class="wordmark" href="https://github.com/nebraska-journalism-ai">Nebraska Journalism AI Workshop</a></div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>APP TITLE AS A QUESTION A READER ASKS</h1>
+    <p class="lede">One or two sentences: what this shows, where it comes from, who it is for.</p>
+    <section class="controls" aria-labelledby="f-h">
+      <h2 id="f-h">Find your place</h2>
+      <div class="row"><label for="search">Search</label><input id="search" type="search" autocomplete="off"></div>
+      <div class="row"><label for="county">County</label><select id="county"><option value="">All counties</option></select></div>
+      <div class="row"><label for="city">City</label><select id="city"><option value="">All cities</option></select></div>
+      <div class="row"><label for="zip">ZIP code</label><select id="zip"><option value="">All ZIP codes</option></select></div>
+    </section>
+    <section aria-live="polite"><p id="count" class="note"></p><div class="table-wrap" id="results"></div></section>
+    <section class="downloads" aria-labelledby="dl-h">
+      <h2 id="dl-h">Download</h2>
+      <ul>
+        <li><button type="button" id="dl-view">What you're looking at (CSV)</button></li>
+        <li><a href="data/latest.csv" download>The whole file (CSV)</a></li>
+      </ul>
+    </section>
+    <section class="about" aria-labelledby="about-h">
+      <h2 id="about-h">About the data</h2>
+      <p>As of DATE. Source: AGENCY. Data and code: <a href="https://github.com/nebraska-journalism-ai/DATA-REPO">DATA-REPO</a>.</p>
+      <ul><li>Plain-language caveats from the data repo's README.</li></ul>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="name">Nebraska Journalism AI Workshop</p>
+      <p>Open data and tools for Nebraska newsrooms.</p>
+      <p>In partnership with the College of Journalism and Mass Communications, University of Nebraska&ndash;Lincoln.</p>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
