@@ -11,6 +11,9 @@ env:
 
 jobs:
   refresh:
+    # The template itself has no real source, so skip it here. Repos made
+    # from the template have a different name, so the job runs there.
+    if: github.repository != 'nebraska-journalism-ai/app-template'
     runs-on: ubuntu-latest
     permissions:
       contents: write
